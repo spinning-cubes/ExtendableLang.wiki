@@ -1,1 +1,1 @@
-n
+Wiki for the **EL** programming language.
