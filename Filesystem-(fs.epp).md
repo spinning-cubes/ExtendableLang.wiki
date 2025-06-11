@@ -1,6 +1,5 @@
-The `fs` library is able to read files (via `FS:read()`) and write (via `FS:write()`).  
-# FS:read()
-This function accepts one argument: the file name (Example: `FS:read("myfile.txt")`)
-# FS:write()
-This function accepts two arguments: the file name and data to write (Example: `FS:write("myfile.txt", "Hello, world!")`)  
-*Yes, I'll add appending soon!*
+The `fs` library provides basic file read/write operations. A more robust version can be implemented later.  
+# FS:read(filename)
+Return the contents of the file `filename`.
+# FS:write(filename, data)
+Write `data` to `filename`. If the file does not exist, it will be created (the directory must exist, it is not created automatically).
